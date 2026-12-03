@@ -1,0 +1,19 @@
+{
+    "name": "com.drakenstark.screenshot-from-camera",
+    "version": "1.0.0",
+    "displayName": "Screenshot From Camera",
+    "description": "A Unity Editor tool for rendering and saving screenshots from a Camera as PNG images.",
+    "unity": "2022.3",
+    "author": {
+        "name": "DrakenStark",
+        "url": "https://github.com/DrakenStark"
+    },
+    "license": "MIT",
+    "keywords": [
+        "screenshot",
+        "camera",
+        "rendertexture",
+        "png",
+        "editor"
+    ]
+}
